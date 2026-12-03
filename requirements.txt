@@ -1,0 +1,10 @@
+# Instalar com:  python -m pip install -r requirements.txt
+# (testado com Python 3.12 e 3.13)
+igraph>=0.10
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
+scikit-learn>=1.5
+matplotlib>=3.7
+notebook
+nbconvert

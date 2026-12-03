@@ -1,0 +1,317 @@
+início Thu Dec  3 08:34:40 -03 2026 | núcleos=1 | RAM livre=121 GB | processos=36
+100 rodadas a rodar (0 já gravadas)
+rodada  28 | 869.4s | RF 0.872 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.598 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.598 | infomap (2 grupos): W=0.65 G=3 ARI=0.10 acc=0.683 | infomap (5%): W=0.65 G=3 ARI=0.10 acc=0.683 | leiden (2 grupos): W=0.675 G=3 ARI=0.05 acc=0.669 | leiden (5%): W=0.825 G=8 ARI=0.06 acc=0.715
+rodada  34 | 907.4s | RF 0.898 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.609 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.609 | infomap (2 grupos): W=0.65 G=3 ARI=0.17 acc=0.715 | infomap (5%): W=0.65 G=3 ARI=0.17 acc=0.715 | leiden (2 grupos): W=0.65 G=3 ARI=0.06 acc=0.660 | leiden (5%): W=0.85 G=9 ARI=0.04 acc=0.686
+rodada  29 | 978.9s | RF 0.884 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.612 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.612 | infomap (2 grupos): W=0.65 G=3 ARI=0.15 acc=0.700 | infomap (5%): W=0.75 G=5 ARI=0.18 acc=0.719 | leiden (2 grupos): W=0.65 G=3 ARI=0.06 acc=0.702 | leiden (5%): W=0.85 G=8 ARI=0.05 acc=0.708
+rodada   6 | 1024.0s | RF 0.908 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.605 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.605 | infomap (2 grupos): W=0.65 G=3 ARI=0.17 acc=0.729 | infomap (5%): W=0.65 G=3 ARI=0.17 acc=0.729 | leiden (2 grupos): W=0.675 G=3 ARI=0.06 acc=0.656 | leiden (5%): W=0.85 G=8 ARI=0.05 acc=0.729
+rodada   9 | 1024.8s | RF 0.908 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.613 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.613 | infomap (2 grupos): W=0.65 G=3 ARI=0.10 acc=0.683 | infomap (5%): W=0.65 G=3 ARI=0.10 acc=0.683 | leiden (2 grupos): W=0.65 G=3 ARI=0.06 acc=0.674 | leiden (5%): W=0.85 G=8 ARI=0.05 acc=0.707
+rodada  31 | 1046.3s | RF 0.882 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.609 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.609 | infomap (2 grupos): W=0.65 G=3 ARI=0.17 acc=0.711 | infomap (5%): W=0.65 G=3 ARI=0.17 acc=0.711 | leiden (2 grupos): W=0.65 G=3 ARI=0.06 acc=0.647 | leiden (5%): W=0.825 G=7 ARI=0.06 acc=0.716
+rodada  33 | 1059.0s | RF 0.882 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.609 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.609 | infomap (2 grupos): W=0.65 G=3 ARI=0.17 acc=0.734 | infomap (5%): W=0.7 G=3 ARI=0.18 acc=0.729 | leiden (2 grupos): W=0.65 G=3 ARI=0.06 acc=0.664 | leiden (5%): W=0.825 G=8 ARI=0.06 acc=0.693
+rodada  24 | 1070.3s | RF 0.884 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.602 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.602 | infomap (2 grupos): W=0.65 G=3 ARI=0.17 acc=0.697 | infomap (5%): W=0.65 G=3 ARI=0.17 acc=0.697 | leiden (2 grupos): W=0.65 G=3 ARI=0.15 acc=0.675 | leiden (5%): W=0.85 G=9 ARI=0.04 acc=0.690
+rodada  13 | 1074.7s | RF 0.883 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.603 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.603 | infomap (2 grupos): W=0.65 G=3 ARI=0.13 acc=0.691 | infomap (5%): W=0.65 G=3 ARI=0.13 acc=0.691 | leiden (2 grupos): W=0.65 G=3 ARI=0.14 acc=0.694 | leiden (5%): W=0.85 G=9 ARI=0.04 acc=0.694
+rodada  14 | 1076.6s | RF 0.880 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.596 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.596 | infomap (2 grupos): W=0.65 G=3 ARI=0.17 acc=0.696 | infomap (5%): W=0.65 G=3 ARI=0.17 acc=0.696 | leiden (2 grupos): W=0.675 G=3 ARI=0.06 acc=0.650 | leiden (5%): W=0.85 G=9 ARI=0.04 acc=0.686
+rodada  26 | 1079.0s | RF 0.890 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.609 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.609 | infomap (2 grupos): W=0.65 G=3 ARI=0.13 acc=0.707 | infomap (5%): W=0.65 G=3 ARI=0.13 acc=0.707 | leiden (2 grupos): W=0.65 G=3 ARI=0.06 acc=0.679 | leiden (5%): W=0.85 G=8 ARI=0.05 acc=0.698
+rodada  15 | 1080.7s | RF 0.875 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.592 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.592 | infomap (2 grupos): W=0.65 G=3 ARI=0.10 acc=0.661 | infomap (5%): W=0.65 G=3 ARI=0.10 acc=0.661 | leiden (2 grupos): W=0.675 G=3 ARI=0.06 acc=0.657 | leiden (5%): W=0.85 G=9 ARI=0.04 acc=0.669
+rodada  18 | 1082.6s | RF 0.883 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.598 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.598 | infomap (2 grupos): W=0.65 G=3 ARI=0.17 acc=0.693 | infomap (5%): W=0.75 G=5 ARI=0.22 acc=0.722 | leiden (2 grupos): W=0.65 G=3 ARI=0.06 acc=0.632 | leiden (5%): W=0.85 G=9 ARI=0.05 acc=0.676
+rodada  20 | 1082.9s | RF 0.884 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.609 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.609 | infomap (2 grupos): W=0.65 G=3 ARI=0.10 acc=0.689 | infomap (5%): W=0.65 G=3 ARI=0.10 acc=0.689 | leiden (2 grupos): W=0.65 G=3 ARI=0.14 acc=0.708 | leiden (5%): W=0.85 G=9 ARI=0.04 acc=0.697
+rodada  11 | 1091.6s | RF 0.884 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.598 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.598 | infomap (2 grupos): W=0.65 G=3 ARI=0.13 acc=0.696 | infomap (5%): W=0.65 G=3 ARI=0.13 acc=0.696 | leiden (2 grupos): W=0.65 G=3 ARI=0.14 acc=0.679 | leiden (5%): W=0.85 G=8 ARI=0.05 acc=0.700
+rodada  27 | 1093.8s | RF 0.883 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.612 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.612 | infomap (2 grupos): W=0.65 G=3 ARI=0.16 acc=0.694 | infomap (5%): W=0.65 G=3 ARI=0.16 acc=0.694 | leiden (2 grupos): W=0.65 G=3 ARI=0.14 acc=0.697 | leiden (5%): W=0.85 G=8 ARI=0.05 acc=0.698
+rodada   1 | 1095.1s | RF 0.899 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.601 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.601 | infomap (2 grupos): W=0.65 G=3 ARI=0.17 acc=0.698 | infomap (5%): W=0.65 G=3 ARI=0.17 acc=0.698 | leiden (2 grupos): W=0.6 G=3 ARI=0.15 acc=0.674 | leiden (5%): W=0.85 G=9 ARI=0.04 acc=0.678
+rodada  25 | 1096.8s | RF 0.906 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.614 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.614 | infomap (2 grupos): W=0.65 G=3 ARI=0.16 acc=0.726 | infomap (5%): W=0.65 G=3 ARI=0.16 acc=0.726 | leiden (2 grupos): W=0.675 G=3 ARI=0.06 acc=0.669 | leiden (5%): W=0.85 G=9 ARI=0.04 acc=0.708
+rodada  32 | 1104.9s | RF 0.879 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.607 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.607 | infomap (2 grupos): W=0.65 G=3 ARI=0.10 acc=0.679 | infomap (5%): W=0.65 G=3 ARI=0.10 acc=0.679 | leiden (2 grupos): W=0.65 G=3 ARI=0.06 acc=0.678 | leiden (5%): W=0.825 G=8 ARI=0.06 acc=0.698
+rodada  22 | 1105.1s | RF 0.873 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.613 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.613 | infomap (2 grupos): W=0.65 G=3 ARI=0.16 acc=0.704 | infomap (5%): W=0.65 G=3 ARI=0.16 acc=0.704 | leiden (2 grupos): W=0.65 G=3 ARI=0.14 acc=0.690 | leiden (5%): W=0.85 G=9 ARI=0.04 acc=0.689
+rodada   7 | 1107.6s | RF 0.890 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.612 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.612 | infomap (2 grupos): W=0.65 G=3 ARI=0.17 acc=0.702 | infomap (5%): W=0.65 G=3 ARI=0.17 acc=0.702 | leiden (2 grupos): W=0.675 G=3 ARI=0.05 acc=0.661 | leiden (5%): W=0.85 G=8 ARI=0.04 acc=0.702
+rodada  12 | 1110.2s | RF 0.908 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.609 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.609 | infomap (2 grupos): W=0.65 G=3 ARI=0.17 acc=0.718 | infomap (5%): W=0.65 G=3 ARI=0.17 acc=0.718 | leiden (2 grupos): W=0.65 G=3 ARI=0.14 acc=0.698 | leiden (5%): W=0.85 G=9 ARI=0.04 acc=0.690
+rodada  19 | 1111.8s | RF 0.902 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.612 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.612 | infomap (2 grupos): W=0.65 G=3 ARI=0.16 acc=0.718 | infomap (5%): W=0.65 G=3 ARI=0.16 acc=0.718 | leiden (2 grupos): W=0.65 G=3 ARI=0.14 acc=0.687 | leiden (5%): W=0.825 G=8 ARI=0.06 acc=0.700
+rodada  21 | 1115.5s | RF 0.883 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.602 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.602 | infomap (2 grupos): W=0.65 G=3 ARI=0.17 acc=0.708 | infomap (5%): W=0.65 G=3 ARI=0.17 acc=0.708 | leiden (2 grupos): W=0.65 G=3 ARI=0.14 acc=0.678 | leiden (5%): W=0.825 G=8 ARI=0.05 acc=0.693
+rodada   2 | 1116.3s | RF 0.886 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.609 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.609 | infomap (2 grupos): W=0.65 G=3 ARI=0.14 acc=0.694 | infomap (5%): W=0.65 G=3 ARI=0.14 acc=0.694 | leiden (2 grupos): W=0.675 G=3 ARI=0.06 acc=0.631 | leiden (5%): W=0.825 G=8 ARI=0.06 acc=0.689
+rodada  16 | 1117.6s | RF 0.902 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.595 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.595 | infomap (2 grupos): W=0.65 G=3 ARI=0.17 acc=0.707 | infomap (5%): W=0.65 G=3 ARI=0.17 acc=0.707 | leiden (2 grupos): W=0.675 G=3 ARI=0.05 acc=0.658 | leiden (5%): W=0.85 G=8 ARI=0.04 acc=0.678
+rodada  17 | 1119.3s | RF 0.897 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.601 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.601 | infomap (2 grupos): W=0.65 G=3 ARI=0.10 acc=0.669 | infomap (5%): W=0.65 G=3 ARI=0.10 acc=0.669 | leiden (2 grupos): W=0.65 G=3 ARI=0.06 acc=0.658 | leiden (5%): W=0.85 G=9 ARI=0.04 acc=0.709
+rodada  30 | 1120.6s | RF 0.890 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.607 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.607 | infomap (2 grupos): W=0.65 G=3 ARI=0.16 acc=0.716 | infomap (5%): W=0.75 G=5 ARI=0.20 acc=0.742 | leiden (2 grupos): W=0.6 G=3 ARI=0.16 acc=0.764 | leiden (5%): W=0.85 G=9 ARI=0.04 acc=0.697
+rodada   5 | 1123.5s | RF 0.880 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.609 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.609 | infomap (2 grupos): W=0.65 G=3 ARI=0.10 acc=0.678 | infomap (5%): W=0.65 G=3 ARI=0.10 acc=0.678 | leiden (2 grupos): W=0.675 G=3 ARI=0.06 acc=0.658 | leiden (5%): W=0.85 G=9 ARI=0.04 acc=0.686
+rodada   8 | 1124.1s | RF 0.886 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.614 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.614 | infomap (2 grupos): W=0.65 G=3 ARI=0.10 acc=0.700 | infomap (5%): W=0.65 G=3 ARI=0.10 acc=0.700 | leiden (2 grupos): W=0.7 G=3 ARI=0.06 acc=0.689 | leiden (5%): W=0.85 G=9 ARI=0.04 acc=0.712
+rodada   3 | 1125.3s | RF 0.886 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.609 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.609 | infomap (2 grupos): W=0.65 G=3 ARI=0.17 acc=0.725 | infomap (5%): W=0.65 G=3 ARI=0.17 acc=0.725 | leiden (2 grupos): W=0.65 G=3 ARI=0.14 acc=0.674 | leiden (5%): W=0.85 G=9 ARI=0.05 acc=0.669
+rodada  23 | 1128.8s | RF 0.876 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.602 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.602 | infomap (2 grupos): W=0.65 G=3 ARI=0.17 acc=0.704 | infomap (5%): W=0.65 G=3 ARI=0.17 acc=0.704 | leiden (2 grupos): W=0.675 G=3 ARI=0.06 acc=0.657 | leiden (5%): W=0.85 G=8 ARI=0.05 acc=0.698
+rodada  10 | 1129.0s | RF 0.883 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.609 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.609 | infomap (2 grupos): W=0.65 G=3 ARI=0.15 acc=0.716 | infomap (5%): W=0.65 G=3 ARI=0.15 acc=0.716 | leiden (2 grupos): W=0.6 G=3 ARI=0.16 acc=0.749 | leiden (5%): W=0.85 G=8 ARI=0.04 acc=0.686
+rodada   4 | 1130.7s | RF 0.884 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.609 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.609 | infomap (2 grupos): W=0.65 G=3 ARI=0.16 acc=0.705 | infomap (5%): W=0.65 G=3 ARI=0.16 acc=0.705 | leiden (2 grupos): W=0.65 G=3 ARI=0.06 acc=0.656 | leiden (5%): W=0.85 G=9 ARI=0.04 acc=0.691
+rodada  35 | 1133.9s | RF 0.877 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.598 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.598 | infomap (2 grupos): W=0.65 G=3 ARI=0.17 acc=0.697 | infomap (5%): W=0.65 G=3 ARI=0.17 acc=0.697 | leiden (2 grupos): W=0.675 G=3 ARI=0.05 acc=0.653 | leiden (5%): W=0.85 G=8 ARI=0.04 acc=0.698
+rodada  36 | 1142.4s | RF 0.875 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.609 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.609 | infomap (2 grupos): W=0.65 G=3 ARI=0.10 acc=0.680 | infomap (5%): W=0.65 G=3 ARI=0.10 acc=0.680 | leiden (2 grupos): W=0.675 G=3 ARI=0.05 acc=0.686 | leiden (5%): W=0.85 G=9 ARI=0.04 acc=0.709
+rodada  37 | 1058.6s | RF 0.871 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.609 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.609 | infomap (2 grupos): W=0.65 G=3 ARI=0.13 acc=0.719 | infomap (5%): W=0.65 G=3 ARI=0.13 acc=0.719 | leiden (2 grupos): W=0.65 G=3 ARI=0.06 acc=0.679 | leiden (5%): W=0.85 G=9 ARI=0.04 acc=0.702
+rodada  47 | 858.8s | RF 0.893 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.609 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.609 | infomap (2 grupos): W=0.65 G=3 ARI=0.16 acc=0.716 | infomap (5%): W=0.65 G=3 ARI=0.16 acc=0.716 | leiden (2 grupos): W=0.675 G=3 ARI=0.05 acc=0.663 | leiden (5%): W=0.825 G=8 ARI=0.06 acc=0.678
+rodada  39 | 964.6s | RF 0.895 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.609 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.609 | infomap (2 grupos): W=0.65 G=3 ARI=0.17 acc=0.715 | infomap (5%): W=0.65 G=3 ARI=0.17 acc=0.715 | leiden (2 grupos): W=0.65 G=3 ARI=0.06 acc=0.697 | leiden (5%): W=0.85 G=8 ARI=0.05 acc=0.716
+rodada  38 | 1093.7s | RF 0.868 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.610 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.610 | infomap (2 grupos): W=0.65 G=3 ARI=0.16 acc=0.697 | infomap (5%): W=0.65 G=3 ARI=0.16 acc=0.697 | leiden (2 grupos): W=0.675 G=3 ARI=0.05 acc=0.664 | leiden (5%): W=0.85 G=9 ARI=0.04 acc=0.689
+rodada  40 | 1034.8s | RF 0.883 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.609 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.609 | infomap (2 grupos): W=0.65 G=3 ARI=0.13 acc=0.702 | infomap (5%): W=0.65 G=3 ARI=0.13 acc=0.702 | leiden (2 grupos): W=0.6 G=3 ARI=0.18 acc=0.711 | leiden (5%): W=0.825 G=7 ARI=0.06 acc=0.708
+rodada  41 | 1035.1s | RF 0.901 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.595 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.595 | infomap (2 grupos): W=0.65 G=3 ARI=0.16 acc=0.702 | infomap (5%): W=0.65 G=3 ARI=0.16 acc=0.702 | leiden (2 grupos): W=0.7 G=3 ARI=0.06 acc=0.647 | leiden (5%): W=0.85 G=9 ARI=0.05 acc=0.678
+rodada  48 | 982.5s | RF 0.868 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.609 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.609 | infomap (2 grupos): W=0.65 G=3 ARI=0.17 acc=0.701 | infomap (5%): W=0.75 G=5 ARI=0.20 acc=0.733 | leiden (2 grupos): W=0.65 G=3 ARI=0.14 acc=0.675 | leiden (5%): W=0.85 G=9 ARI=0.04 acc=0.679
+rodada  62 | 958.2s | RF 0.876 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.609 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.609 | infomap (2 grupos): W=0.65 G=3 ARI=0.17 acc=0.686 | infomap (5%): W=0.65 G=3 ARI=0.17 acc=0.686 | leiden (2 grupos): W=0.65 G=3 ARI=0.06 acc=0.653 | leiden (5%): W=0.85 G=8 ARI=0.04 acc=0.671
+rodada  49 | 1022.7s | RF 0.871 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.614 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.614 | infomap (2 grupos): W=0.65 G=3 ARI=0.10 acc=0.675 | infomap (5%): W=0.65 G=3 ARI=0.10 acc=0.675 | leiden (2 grupos): W=0.675 G=3 ARI=0.06 acc=0.693 | leiden (5%): W=0.85 G=9 ARI=0.04 acc=0.718
+rodada  42 | 1069.1s | RF 0.876 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.603 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.603 | infomap (2 grupos): W=0.65 G=3 ARI=0.10 acc=0.672 | infomap (5%): W=0.65 G=3 ARI=0.10 acc=0.672 | leiden (2 grupos): W=0.675 G=3 ARI=0.06 acc=0.658 | leiden (5%): W=0.825 G=8 ARI=0.06 acc=0.697
+rodada  53 | 1036.3s | RF 0.873 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.609 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.609 | infomap (2 grupos): W=0.65 G=3 ARI=0.17 acc=0.705 | infomap (5%): W=0.75 G=5 ARI=0.22 acc=0.712 | leiden (2 grupos): W=0.65 G=3 ARI=0.14 acc=0.679 | leiden (5%): W=0.85 G=9 ARI=0.04 acc=0.685
+rodada  63 | 1017.1s | RF 0.883 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.609 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.609 | infomap (2 grupos): W=0.65 G=2 ARI=0.17 acc=0.716 | infomap (5%): W=0.65 G=2 ARI=0.17 acc=0.716 | leiden (2 grupos): W=0.675 G=3 ARI=0.06 acc=0.653 | leiden (5%): W=0.825 G=8 ARI=0.06 acc=0.694
+rodada  46 | 1060.4s | RF 0.888 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.609 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.609 | infomap (2 grupos): W=0.65 G=3 ARI=0.13 acc=0.711 | infomap (5%): W=0.65 G=3 ARI=0.13 acc=0.711 | leiden (2 grupos): W=0.675 G=3 ARI=0.05 acc=0.665 | leiden (5%): W=0.85 G=9 ARI=0.04 acc=0.650
+rodada  44 | 1070.2s | RF 0.893 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.609 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.609 | infomap (2 grupos): W=0.65 G=3 ARI=0.17 acc=0.713 | infomap (5%): W=0.65 G=3 ARI=0.17 acc=0.713 | leiden (2 grupos): W=0.675 G=3 ARI=0.06 acc=0.664 | leiden (5%): W=0.85 G=9 ARI=0.04 acc=0.705
+rodada  61 | 1030.0s | RF 0.895 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.607 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.607 | infomap (2 grupos): W=0.65 G=3 ARI=0.17 acc=0.723 | infomap (5%): W=0.75 G=5 ARI=0.19 acc=0.725 | leiden (2 grupos): W=0.65 G=3 ARI=0.06 acc=0.676 | leiden (5%): W=0.85 G=9 ARI=0.05 acc=0.700
+rodada  69 | 1019.6s | RF 0.887 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.595 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.595 | infomap (2 grupos): W=0.65 G=3 ARI=0.14 acc=0.698 | infomap (5%): W=0.65 G=3 ARI=0.14 acc=0.698 | leiden (2 grupos): W=0.625 G=3 ARI=0.17 acc=0.702 | leiden (5%): W=0.85 G=9 ARI=0.03 acc=0.690
+rodada  55 | 1046.7s | RF 0.888 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.609 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.609 | infomap (2 grupos): W=0.65 G=3 ARI=0.17 acc=0.725 | infomap (5%): W=0.65 G=3 ARI=0.17 acc=0.725 | leiden (2 grupos): W=0.675 G=3 ARI=0.06 acc=0.667 | leiden (5%): W=0.85 G=8 ARI=0.05 acc=0.704
+rodada  51 | 1063.7s | RF 0.872 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.599 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.599 | infomap (2 grupos): W=0.65 G=3 ARI=0.17 acc=0.702 | infomap (5%): W=0.65 G=3 ARI=0.17 acc=0.702 | leiden (2 grupos): W=0.675 G=3 ARI=0.05 acc=0.663 | leiden (5%): W=0.85 G=9 ARI=0.04 acc=0.674
+rodada  59 | 1046.3s | RF 0.879 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.594 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.594 | infomap (2 grupos): W=0.65 G=3 ARI=0.18 acc=0.700 | infomap (5%): W=0.65 G=3 ARI=0.18 acc=0.700 | leiden (2 grupos): W=0.6 G=3 ARI=0.19 acc=0.713 | leiden (5%): W=0.85 G=8 ARI=0.05 acc=0.716
+rodada  68 | 1043.6s | RF 0.893 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.598 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.598 | infomap (2 grupos): W=0.65 G=3 ARI=0.16 acc=0.691 | infomap (5%): W=0.75 G=5 ARI=0.20 acc=0.731 | leiden (2 grupos): W=0.675 G=3 ARI=0.06 acc=0.658 | leiden (5%): W=0.85 G=9 ARI=0.05 acc=0.707
+rodada  57 | 1065.2s | RF 0.879 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.585 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.585 | infomap (2 grupos): W=0.65 G=3 ARI=0.10 acc=0.665 | infomap (5%): W=0.65 G=3 ARI=0.10 acc=0.665 | leiden (2 grupos): W=0.625 G=3 ARI=0.16 acc=0.707 | leiden (5%): W=0.85 G=8 ARI=0.05 acc=0.730
+rodada  50 | 1099.1s | RF 0.895 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.595 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.595 | infomap (2 grupos): W=0.65 G=3 ARI=0.14 acc=0.698 | infomap (5%): W=0.65 G=3 ARI=0.14 acc=0.698 | leiden (2 grupos): W=0.675 G=3 ARI=0.06 acc=0.674 | leiden (5%): W=0.85 G=9 ARI=0.05 acc=0.700
+rodada  60 | 1066.5s | RF 0.876 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.596 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.596 | infomap (2 grupos): W=0.65 G=3 ARI=0.17 acc=0.700 | infomap (5%): W=0.75 G=5 ARI=0.22 acc=0.738 | leiden (2 grupos): W=0.65 G=3 ARI=0.06 acc=0.656 | leiden (5%): W=0.825 G=8 ARI=0.06 acc=0.679
+rodada  43 | 1124.5s | RF 0.888 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.603 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.603 | infomap (2 grupos): W=0.65 G=3 ARI=0.13 acc=0.683 | infomap (5%): W=0.65 G=3 ARI=0.13 acc=0.683 | leiden (2 grupos): W=0.65 G=3 ARI=0.14 acc=0.682 | leiden (5%): W=0.85 G=8 ARI=0.05 acc=0.682
+rodada  52 | 1090.0s | RF 0.879 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.595 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.595 | infomap (2 grupos): W=0.65 G=3 ARI=0.14 acc=0.689 | infomap (5%): W=0.65 G=3 ARI=0.14 acc=0.689 | leiden (2 grupos): W=0.65 G=3 ARI=0.06 acc=0.663 | leiden (5%): W=0.85 G=9 ARI=0.04 acc=0.672
+rodada  65 | 1062.5s | RF 0.891 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.607 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.607 | infomap (2 grupos): W=0.65 G=3 ARI=0.17 acc=0.722 | infomap (5%): W=0.75 G=5 ARI=0.20 acc=0.731 | leiden (2 grupos): W=0.65 G=3 ARI=0.14 acc=0.694 | leiden (5%): W=0.85 G=9 ARI=0.04 acc=0.705
+rodada  54 | 1091.2s | RF 0.883 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.609 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.609 | infomap (2 grupos): W=0.65 G=3 ARI=0.10 acc=0.686 | infomap (5%): W=0.65 G=3 ARI=0.10 acc=0.686 | leiden (2 grupos): W=0.675 G=3 ARI=0.06 acc=0.652 | leiden (5%): W=0.85 G=9 ARI=0.04 acc=0.687
+rodada  66 | 1068.2s | RF 0.887 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.609 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.609 | infomap (2 grupos): W=0.65 G=3 ARI=0.17 acc=0.711 | infomap (5%): W=0.65 G=3 ARI=0.17 acc=0.711 | leiden (2 grupos): W=0.675 G=3 ARI=0.05 acc=0.674 | leiden (5%): W=0.85 G=9 ARI=0.04 acc=0.676
+rodada  58 | 1102.7s | RF 0.866 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.610 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.610 | infomap (2 grupos): W=0.65 G=3 ARI=0.16 acc=0.689 | infomap (5%): W=0.65 G=3 ARI=0.16 acc=0.689 | leiden (2 grupos): W=0.65 G=3 ARI=0.06 acc=0.640 | leiden (5%): W=0.85 G=9 ARI=0.04 acc=0.691
+rodada  56 | 1107.8s | RF 0.861 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.596 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.596 | infomap (2 grupos): W=0.65 G=3 ARI=0.10 acc=0.653 | infomap (5%): W=0.65 G=3 ARI=0.10 acc=0.653 | leiden (2 grupos): W=0.675 G=3 ARI=0.06 acc=0.658 | leiden (5%): W=0.85 G=9 ARI=0.04 acc=0.690
+rodada  67 | 1094.2s | RF 0.877 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.609 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.609 | infomap (2 grupos): W=0.65 G=3 ARI=0.16 acc=0.709 | infomap (5%): W=0.65 G=3 ARI=0.16 acc=0.709 | leiden (2 grupos): W=0.6 G=3 ARI=0.08 acc=0.686 | leiden (5%): W=0.825 G=8 ARI=0.06 acc=0.696
+rodada  45 | 1146.8s | RF 0.894 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.605 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.605 | infomap (2 grupos): W=0.65 G=3 ARI=0.14 acc=0.698 | infomap (5%): W=0.65 G=3 ARI=0.14 acc=0.698 | leiden (2 grupos): W=0.6 G=3 ARI=0.14 acc=0.686 | leiden (5%): W=0.85 G=9 ARI=0.04 acc=0.678
+rodada  64 | 1112.6s | RF 0.866 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.598 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.598 | infomap (2 grupos): W=0.65 G=3 ARI=0.13 acc=0.665 | infomap (5%): W=0.65 G=3 ARI=0.13 acc=0.665 | leiden (2 grupos): W=0.675 G=3 ARI=0.06 acc=0.627 | leiden (5%): W=0.85 G=8 ARI=0.04 acc=0.679
+rodada  71 | 1108.7s | RF 0.895 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.609 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.609 | infomap (2 grupos): W=0.65 G=3 ARI=0.16 acc=0.708 | infomap (5%): W=0.65 G=3 ARI=0.16 acc=0.708 | leiden (2 grupos): W=0.675 G=3 ARI=0.06 acc=0.675 | leiden (5%): W=0.85 G=9 ARI=0.04 acc=0.696
+rodada  72 | 1100.3s | RF 0.888 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.609 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.609 | infomap (2 grupos): W=0.65 G=3 ARI=0.10 acc=0.679 | infomap (5%): W=0.65 G=3 ARI=0.10 acc=0.679 | leiden (2 grupos): W=0.6 G=3 ARI=0.18 acc=0.715 | leiden (5%): W=0.825 G=7 ARI=0.06 acc=0.702
+rodada  70 | 1113.2s | RF 0.888 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.594 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.594 | infomap (2 grupos): W=0.65 G=3 ARI=0.10 acc=0.664 | infomap (5%): W=0.65 G=3 ARI=0.10 acc=0.664 | leiden (2 grupos): W=0.675 G=3 ARI=0.06 acc=0.650 | leiden (5%): W=0.85 G=9 ARI=0.04 acc=0.694
+rodada  75 | 743.0s | RF 0.864 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.610 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.610 | infomap (2 grupos): W=0.65 G=3 ARI=0.17 acc=0.718 | infomap (5%): W=0.75 G=5 ARI=0.22 acc=0.737 | leiden (2 grupos): W=0.675 G=3 ARI=0.14 acc=0.777 | leiden (5%): W=0.85 G=8 ARI=0.05 acc=0.696
+rodada  73 | 783.3s | RF 0.875 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.598 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.598 | infomap (2 grupos): W=0.65 G=3 ARI=0.17 acc=0.682 | infomap (5%): W=0.65 G=3 ARI=0.17 acc=0.682 | leiden (2 grupos): W=0.65 G=3 ARI=0.06 acc=0.649 | leiden (5%): W=0.85 G=9 ARI=0.04 acc=0.678
+rodada  74 | 781.3s | RF 0.887 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.609 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.609 | infomap (2 grupos): W=0.65 G=3 ARI=0.13 acc=0.696 | infomap (5%): W=0.65 G=3 ARI=0.13 acc=0.696 | leiden (2 grupos): W=0.6 G=3 ARI=0.15 acc=0.707 | leiden (5%): W=0.85 G=8 ARI=0.04 acc=0.701
+rodada  77 | 708.0s | RF 0.884 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.610 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.610 | infomap (2 grupos): W=0.65 G=3 ARI=0.16 acc=0.715 | infomap (5%): W=0.65 G=3 ARI=0.16 acc=0.715 | leiden (2 grupos): W=0.65 G=3 ARI=0.14 acc=0.690 | leiden (5%): W=0.85 G=9 ARI=0.04 acc=0.691
+rodada  78 | 707.7s | RF 0.887 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.595 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.595 | infomap (2 grupos): W=0.65 G=3 ARI=0.17 acc=0.678 | infomap (5%): W=0.65 G=3 ARI=0.17 acc=0.678 | leiden (2 grupos): W=0.65 G=3 ARI=0.06 acc=0.636 | leiden (5%): W=0.85 G=9 ARI=0.04 acc=0.650
+rodada  83 | 686.0s | RF 0.883 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.609 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.609 | infomap (2 grupos): W=0.65 G=3 ARI=0.17 acc=0.738 | infomap (5%): W=0.65 G=3 ARI=0.17 acc=0.738 | leiden (2 grupos): W=0.625 G=3 ARI=0.18 acc=0.697 | leiden (5%): W=0.85 G=8 ARI=0.05 acc=0.696
+rodada  97 | 635.1s | RF 0.890 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.616 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.616 | infomap (2 grupos): W=0.65 G=3 ARI=0.17 acc=0.705 | infomap (5%): W=0.75 G=5 ARI=0.20 acc=0.727 | leiden (2 grupos): W=0.625 G=3 ARI=0.19 acc=0.788 | leiden (5%): W=0.85 G=8 ARI=0.04 acc=0.685
+rodada  94 | 654.8s | RF 0.877 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.605 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.605 | infomap (2 grupos): W=0.65 G=3 ARI=0.10 acc=0.669 | infomap (5%): W=0.65 G=3 ARI=0.10 acc=0.669 | leiden (2 grupos): W=0.65 G=3 ARI=0.06 acc=0.647 | leiden (5%): W=0.85 G=8 ARI=0.04 acc=0.674
+rodada  91 | 683.1s | RF 0.893 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.599 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.599 | infomap (2 grupos): W=0.65 G=3 ARI=0.10 acc=0.671 | infomap (5%): W=0.65 G=3 ARI=0.10 acc=0.671 | leiden (2 grupos): W=0.65 G=3 ARI=0.18 acc=0.763 | leiden (5%): W=0.85 G=9 ARI=0.04 acc=0.689
+rodada 100 | 650.4s | RF 0.875 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.592 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.592 | infomap (2 grupos): W=0.65 G=3 ARI=0.17 acc=0.712 | infomap (5%): W=0.65 G=3 ARI=0.17 acc=0.712 | leiden (2 grupos): W=0.625 G=3 ARI=0.17 acc=0.700 | leiden (5%): W=0.85 G=8 ARI=0.05 acc=0.676
+rodada  99 | 661.9s | RF 0.883 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.603 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.603 | infomap (2 grupos): W=0.65 G=3 ARI=0.17 acc=0.709 | infomap (5%): W=0.65 G=3 ARI=0.17 acc=0.709 | leiden (2 grupos): W=0.65 G=3 ARI=0.14 acc=0.691 | leiden (5%): W=0.85 G=9 ARI=0.05 acc=0.693
+rodada  98 | 676.2s | RF 0.895 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.603 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.603 | infomap (2 grupos): W=0.65 G=3 ARI=0.16 acc=0.701 | infomap (5%): W=0.65 G=3 ARI=0.16 acc=0.701 | leiden (2 grupos): W=0.625 G=3 ARI=0.17 acc=0.682 | leiden (5%): W=0.85 G=9 ARI=0.04 acc=0.652
+rodada  76 | 892.9s | RF 0.898 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.592 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.592 | infomap (2 grupos): W=0.65 G=3 ARI=0.13 acc=0.690 | infomap (5%): W=0.65 G=3 ARI=0.13 acc=0.690 | leiden (2 grupos): W=0.65 G=3 ARI=0.14 acc=0.698 | leiden (5%): W=0.85 G=9 ARI=0.04 acc=0.696
+rodada  80 | 829.8s | RF 0.883 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.607 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.607 | infomap (2 grupos): W=0.65 G=3 ARI=0.11 acc=0.675 | infomap (5%): W=0.65 G=3 ARI=0.11 acc=0.675 | leiden (2 grupos): W=0.675 G=3 ARI=0.05 acc=0.657 | leiden (5%): W=0.85 G=9 ARI=0.05 acc=0.709
+rodada  79 | 857.6s | RF 0.891 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.613 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.613 | infomap (2 grupos): W=0.65 G=3 ARI=0.17 acc=0.704 | infomap (5%): W=0.75 G=5 ARI=0.20 acc=0.718 | leiden (2 grupos): W=0.675 G=3 ARI=0.06 acc=0.657 | leiden (5%): W=0.85 G=8 ARI=0.04 acc=0.687
+rodada  84 | 791.6s | RF 0.887 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.603 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.603 | infomap (2 grupos): W=0.65 G=3 ARI=0.17 acc=0.709 | infomap (5%): W=0.65 G=3 ARI=0.17 acc=0.709 | leiden (2 grupos): W=0.675 G=3 ARI=0.06 acc=0.654 | leiden (5%): W=0.85 G=8 ARI=0.04 acc=0.712
+rodada  90 | 774.9s | RF 0.884 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.609 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.609 | infomap (2 grupos): W=0.65 G=3 ARI=0.17 acc=0.720 | infomap (5%): W=0.65 G=3 ARI=0.17 acc=0.720 | leiden (2 grupos): W=0.675 G=3 ARI=0.05 acc=0.660 | leiden (5%): W=0.85 G=8 ARI=0.06 acc=0.660
+rodada  89 | 779.7s | RF 0.895 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.612 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.612 | infomap (2 grupos): W=0.65 G=3 ARI=0.16 acc=0.704 | infomap (5%): W=0.65 G=3 ARI=0.16 acc=0.704 | leiden (2 grupos): W=0.675 G=3 ARI=0.06 acc=0.674 | leiden (5%): W=0.85 G=8 ARI=0.04 acc=0.689
+rodada  82 | 823.1s | RF 0.890 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.602 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.602 | infomap (2 grupos): W=0.65 G=3 ARI=0.10 acc=0.660 | infomap (5%): W=0.65 G=3 ARI=0.10 acc=0.660 | leiden (2 grupos): W=0.65 G=3 ARI=0.14 acc=0.693 | leiden (5%): W=0.85 G=8 ARI=0.04 acc=0.715
+rodada  87 | 792.7s | RF 0.880 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.606 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.606 | infomap (2 grupos): W=0.65 G=3 ARI=0.16 acc=0.685 | infomap (5%): W=0.75 G=5 ARI=0.20 acc=0.698 | leiden (2 grupos): W=0.675 G=3 ARI=0.06 acc=0.640 | leiden (5%): W=0.85 G=8 ARI=0.05 acc=0.675
+rodada  81 | 846.2s | RF 0.916 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.601 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.601 | infomap (2 grupos): W=0.65 G=3 ARI=0.14 acc=0.705 | infomap (5%): W=0.65 G=3 ARI=0.14 acc=0.705 | leiden (2 grupos): W=0.6 G=3 ARI=0.18 acc=0.709 | leiden (5%): W=0.85 G=8 ARI=0.05 acc=0.697
+rodada  85 | 818.1s | RF 0.879 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.609 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.609 | infomap (2 grupos): W=0.65 G=3 ARI=0.16 acc=0.715 | infomap (5%): W=0.65 G=3 ARI=0.16 acc=0.715 | leiden (2 grupos): W=0.625 G=3 ARI=0.18 acc=0.787 | leiden (5%): W=0.85 G=9 ARI=0.04 acc=0.705
+rodada  86 | 816.5s | RF 0.894 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.598 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.598 | infomap (2 grupos): W=0.65 G=2 ARI=0.03 acc=0.613 | infomap (5%): W=0.65 G=2 ARI=0.03 acc=0.613 | leiden (2 grupos): W=0.625 G=3 ARI=0.17 acc=0.693 | leiden (5%): W=0.85 G=9 ARI=0.04 acc=0.694
+rodada  92 | 784.8s | RF 0.912 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.609 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.609 | infomap (2 grupos): W=0.65 G=3 ARI=0.10 acc=0.697 | infomap (5%): W=0.65 G=3 ARI=0.10 acc=0.697 | leiden (2 grupos): W=0.675 G=3 ARI=0.05 acc=0.656 | leiden (5%): W=0.825 G=8 ARI=0.06 acc=0.701
+rodada  88 | 814.0s | RF 0.883 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.599 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.599 | infomap (2 grupos): W=0.65 G=3 ARI=0.17 acc=0.693 | infomap (5%): W=0.65 G=3 ARI=0.17 acc=0.693 | leiden (2 grupos): W=0.675 G=3 ARI=0.05 acc=0.663 | leiden (5%): W=0.85 G=8 ARI=0.04 acc=0.676
+rodada  95 | 781.0s | RF 0.879 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.601 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.601 | infomap (2 grupos): W=0.65 G=3 ARI=0.17 acc=0.700 | infomap (5%): W=0.75 G=5 ARI=0.22 acc=0.742 | leiden (2 grupos): W=0.65 G=3 ARI=0.14 acc=0.686 | leiden (5%): W=0.85 G=9 ARI=0.05 acc=0.709
+rodada  93 | 792.1s | RF 0.879 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.609 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.609 | infomap (2 grupos): W=0.65 G=3 ARI=0.14 acc=0.701 | infomap (5%): W=0.65 G=3 ARI=0.14 acc=0.701 | leiden (2 grupos): W=0.65 G=3 ARI=0.06 acc=0.667 | leiden (5%): W=0.85 G=8 ARI=0.05 acc=0.682
+rodada  96 | 783.5s | RF 0.872 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.607 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.607 | infomap (2 grupos): W=0.65 G=3 ARI=0.16 acc=0.705 | infomap (5%): W=0.65 G=3 ARI=0.16 acc=0.705 | leiden (2 grupos): W=0.625 G=3 ARI=0.07 acc=0.657 | leiden (5%): W=0.85 G=8 ARI=0.04 acc=0.694
+100 rodadas
+
+                                       metodo  acuracia  acuracia_dp  acuracia_min  acuracia_max   auc  recall  especificidade  segundos
+                           arvore_decisao | A     0.870        0.012         0.831         0.895 0.903   0.778           0.930     0.021
+                            random_forest | A     0.885        0.011         0.861         0.916 0.934   0.797           0.942     1.708
+                              rede_neural | A     0.877        0.012         0.848         0.906 0.926   0.784           0.938     0.487
+                      regressao_logistica | A     0.888        0.010         0.862         0.912 0.935   0.804           0.942     0.022
+                             knn | referencia     0.857        0.011         0.825         0.883 0.912   0.694           0.961     0.042
+                         maioria | referencia     0.609        0.000         0.609         0.609 0.500   0.000           1.000     0.000
+                    kmeans (cotovelo) | grupo     0.722        0.019         0.671         0.773 0.787   0.531           0.845     4.097
+                         kmeans (k=2) | grupo     0.729        0.015         0.696         0.767 0.724   0.701           0.746     0.041
+                              hdbscan | grupo     0.665        0.014         0.628         0.691 0.619   0.284           0.910     2.573
+                 espectral (2 grupos) | grupo     0.605        0.006         0.585         0.616 0.526   0.095           0.933   240.097
+              espectral (2 grupos) | subgrupo     0.751        0.015         0.708         0.789 0.738   0.606           0.845   243.616
+         espectral (2 grupos) | rep. pagerank     0.669        0.041         0.609         0.722 0.656   0.320           0.893   241.846
+espectral (2 grupos) | rep. agrupamento_local     0.613        0.021         0.561         0.700 0.547   0.135           0.920   241.846
+     espectral (2 grupos) | rep. participacao     0.610        0.016         0.591         0.689 0.533   0.110           0.932   241.846
+               espectral (2 grupos) | passeio     0.814        0.014         0.767         0.844 0.877   0.668           0.908     0.228
+                       espectral (5%) | grupo     0.605        0.006         0.585         0.616 0.526   0.095           0.933   240.097
+                    espectral (5%) | subgrupo     0.751        0.015         0.708         0.789 0.738   0.606           0.845   243.626
+               espectral (5%) | rep. pagerank     0.669        0.041         0.609         0.722 0.656   0.320           0.893   240.260
+      espectral (5%) | rep. agrupamento_local     0.613        0.021         0.561         0.700 0.547   0.135           0.920   240.260
+           espectral (5%) | rep. participacao     0.610        0.016         0.591         0.689 0.533   0.110           0.932   240.260
+                     espectral (5%) | passeio     0.814        0.014         0.767         0.844 0.877   0.668           0.908     0.227
+                   infomap (2 grupos) | grupo     0.698        0.019         0.613         0.738 0.646   0.362           0.914   383.069
+                infomap (2 grupos) | subgrupo     0.698        0.019         0.613         0.738 0.646   0.362           0.914   416.005
+           infomap (2 grupos) | rep. pagerank     0.712        0.017         0.675         0.755 0.697   0.556           0.811   394.210
+  infomap (2 grupos) | rep. agrupamento_local     0.750        0.017         0.707         0.788 0.750   0.635           0.823   394.210
+       infomap (2 grupos) | rep. participacao     0.732        0.034         0.639         0.785 0.700   0.499           0.881   394.210
+                 infomap (2 grupos) | passeio     0.741        0.011         0.705         0.763 0.877   0.358           0.986     6.627
+                         infomap (5%) | grupo     0.701        0.022         0.613         0.742 0.656   0.390           0.900   383.069
+                      infomap (5%) | subgrupo     0.703        0.025         0.613         0.760 0.656   0.384           0.909   414.249
+                 infomap (5%) | rep. pagerank     0.717        0.020         0.675         0.764 0.709   0.579           0.806   386.749
+        infomap (5%) | rep. agrupamento_local     0.748        0.018         0.686         0.788 0.753   0.649           0.811   386.749
+             infomap (5%) | rep. participacao     0.692        0.100         0.328         0.785 0.679   0.521           0.802   386.749
+                       infomap (5%) | passeio     0.748        0.019         0.705         0.803 0.877   0.387           0.980     6.053
+                    leiden (2 grupos) | grupo     0.678        0.031         0.627         0.788 0.711   0.691           0.670   109.593
+                 leiden (2 grupos) | subgrupo     0.743        0.026         0.674         0.788 0.814   0.664           0.794   114.445
+            leiden (2 grupos) | rep. pagerank     0.614        0.031         0.551         0.729 0.647   0.617           0.612   117.189
+   leiden (2 grupos) | rep. agrupamento_local     0.648        0.048         0.493         0.799 0.691   0.627           0.662   117.189
+        leiden (2 grupos) | rep. participacao     0.595        0.096         0.372         0.793 0.535   0.410           0.714   117.189
+                  leiden (2 grupos) | passeio     0.742        0.016         0.701         0.791 0.877   0.367           0.983     6.003
+                          leiden (5%) | grupo     0.692        0.015         0.650         0.730 0.760   0.667           0.709   109.593
+                       leiden (5%) | subgrupo     0.767        0.013         0.733         0.796 0.828   0.575           0.891   109.967
+                  leiden (5%) | rep. pagerank     0.718        0.018         0.682         0.759 0.778   0.616           0.783   110.067
+         leiden (5%) | rep. agrupamento_local     0.722        0.026         0.654         0.795 0.785   0.558           0.827   110.066
+              leiden (5%) | rep. participacao     0.712        0.035         0.580         0.770 0.767   0.589           0.791   110.066
+                        leiden (5%) | passeio     0.814        0.014         0.767         0.844 0.878   0.666           0.908     0.266
+         arvore_decisao | B leiden estrutural     0.869        0.012         0.828         0.904 0.899   0.773           0.931     0.029
+          random_forest | B leiden estrutural     0.881        0.011         0.843         0.909 0.931   0.793           0.938     2.081
+            rede_neural | B leiden estrutural     0.871        0.014         0.817         0.899 0.922   0.775           0.932     0.556
+    regressao_logistica | B leiden estrutural     0.885        0.011         0.860         0.913 0.934   0.800           0.940     0.048
+         arvore_decisao | B leiden com rotulo     0.865        0.012         0.839         0.904 0.902   0.774           0.923     0.032
+          random_forest | B leiden com rotulo     0.878        0.011         0.850         0.901 0.928   0.790           0.935     2.140
+            rede_neural | B leiden com rotulo     0.874        0.013         0.836         0.899 0.922   0.776           0.937     0.506
+    regressao_logistica | B leiden com rotulo     0.886        0.011         0.858         0.915 0.934   0.800           0.941     0.054
+        arvore_decisao | B infomap estrutural     0.865        0.014         0.815         0.895 0.899   0.769           0.928     0.021
+         random_forest | B infomap estrutural     0.881        0.011         0.850         0.905 0.929   0.787           0.942     1.819
+           rede_neural | B infomap estrutural     0.875        0.013         0.843         0.905 0.925   0.779           0.936     0.428
+   regressao_logistica | B infomap estrutural     0.887        0.009         0.864         0.909 0.935   0.804           0.941     0.026
+        arvore_decisao | B infomap com rotulo     0.867        0.012         0.840         0.894 0.908   0.773           0.927     0.024
+         random_forest | B infomap com rotulo     0.881        0.010         0.853         0.910 0.930   0.790           0.940     1.923
+           rede_neural | B infomap com rotulo     0.876        0.015         0.811         0.906 0.926   0.781           0.937     0.419
+   regressao_logistica | B infomap com rotulo     0.888        0.010         0.862         0.910 0.935   0.805           0.942     0.033
+      arvore_decisao | B espectral estrutural     0.869        0.012         0.829         0.895 0.900   0.777           0.929     0.019
+       random_forest | B espectral estrutural     0.881        0.011         0.851         0.906 0.932   0.795           0.937     1.692
+         rede_neural | B espectral estrutural     0.874        0.015         0.817         0.905 0.925   0.778           0.935     0.466
+ regressao_logistica | B espectral estrutural     0.888        0.010         0.868         0.913 0.935   0.805           0.941     0.026
+      arvore_decisao | B espectral com rotulo     0.865        0.012         0.836         0.895 0.902   0.777           0.921     0.021
+       random_forest | B espectral com rotulo     0.880        0.010         0.850         0.906 0.930   0.796           0.934     1.922
+         rede_neural | B espectral com rotulo     0.874        0.014         0.829         0.901 0.923   0.777           0.936     0.406
+ regressao_logistica | B espectral com rotulo     0.888        0.011         0.861         0.913 0.935   0.804           0.942     0.034
+         arvore_decisao | B kmeans estrutural     0.869        0.013         0.837         0.897 0.900   0.774           0.930     0.027
+          random_forest | B kmeans estrutural     0.882        0.010         0.857         0.912 0.931   0.791           0.941     1.978
+            rede_neural | B kmeans estrutural     0.869        0.015         0.829         0.905 0.921   0.772           0.931     0.507
+    regressao_logistica | B kmeans estrutural     0.885        0.011         0.855         0.909 0.934   0.802           0.939     0.041
+         arvore_decisao | B kmeans com rotulo     0.865        0.012         0.840         0.898 0.901   0.776           0.922     0.030
+          random_forest | B kmeans com rotulo     0.879        0.011         0.851         0.915 0.929   0.792           0.935     2.035
+            rede_neural | B kmeans com rotulo     0.871        0.014         0.811         0.902 0.921   0.774           0.934     0.473
+    regressao_logistica | B kmeans com rotulo     0.885        0.011         0.861         0.908 0.934   0.801           0.940     0.052
+
+            particao   ari  ari_dp  ari_min  ari_max  n_grupos     W  segundos
+   kmeans (cotovelo) 0.052   0.007    0.037    0.073     10.32   NaN     4.097
+        kmeans (k=2) 0.212   0.004    0.182    0.233      2.00   NaN     0.041
+             hdbscan 0.100   0.001    0.096    0.104      3.00   NaN     2.573
+espectral (2 grupos) 0.021   0.000    0.020    0.021      2.00 0.850   240.097
+      espectral (5%) 0.021   0.000    0.020    0.021      2.00 0.850   240.097
+  infomap (2 grupos) 0.145   0.027    0.026    0.180      2.98 0.650   383.069
+        infomap (5%) 0.151   0.035    0.026    0.221      3.26 0.665   383.069
+   leiden (2 grupos) 0.094   0.049    0.054    0.187      3.00 0.653   109.593
+         leiden (5%) 0.046   0.007    0.035    0.063      8.48 0.846   109.593
+
+Vereditos (acurácia):
+veredito                                        1 melhor  1 melhor (< 0,02)  2 melhor  equivalentes  inconclusivo
+pergunta                                                                                                         
+Classificador − kNN                                    3                  1         0             0             0
+Complemento: B − A                                     0                  0         0            30             2
+Critério 2 grupos − 5%                                 0                  0         4             8             6
+Rede (grupo) − agrupamento tradicional (grupo)         3                  0        13             0             2
+Rede − classificador tradicional                       0                  0       144             0             0
+
+Versões:
+Empty DataFrame
+Columns: []
+Index: []
+fim Thu Dec  3 09:24:17 -03 2026 | baixe o arquivo resultados_lab.tar.gz
+início Thu Dec  3 10:18:40 -03 2026 | núcleos=40 | RAM livre=116 GB | processos=2
+2 rodadas a rodar (98 já gravadas)
+rodada  22 | 260.1s | RF 0.905 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.609 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.609 | infomap (2 grupos): W=0.65 G=3 ARI=0.17 acc=0.712 | infomap (5%): W=0.65 G=3 ARI=0.17 acc=0.712 | leiden (2 grupos): W=0.675 G=3 ARI=0.06 acc=0.658 | leiden (5%): W=0.85 G=9 ARI=0.04 acc=0.678
+rodada  68 | 262.5s | RF 0.886 | espectral (2 grupos): W=0.85 G=2 ARI=0.02 acc=0.613 | espectral (5%): W=0.85 G=2 ARI=0.02 acc=0.613 | infomap (2 grupos): W=0.65 G=3 ARI=0.16 acc=0.723 | infomap (5%): W=0.65 G=3 ARI=0.16 acc=0.723 | leiden (2 grupos): W=0.675 G=3 ARI=0.06 acc=0.665 | leiden (5%): W=0.85 G=8 ARI=0.04 acc=0.697
+100 rodadas
+
+                                       metodo  acuracia  acuracia_dp  acuracia_min  acuracia_max   auc  recall  especificidade  segundos
+                           arvore_decisao | A     0.871        0.012         0.831         0.895 0.903   0.778           0.930     0.020
+                            random_forest | A     0.885        0.011         0.861         0.916 0.935   0.798           0.942     1.701
+                              rede_neural | A     0.877        0.012         0.848         0.906 0.926   0.784           0.937     0.486
+                      regressao_logistica | A     0.888        0.010         0.862         0.912 0.935   0.805           0.942     0.022
+                             knn | referencia     0.857        0.011         0.825         0.883 0.912   0.695           0.961     0.042
+                         maioria | referencia     0.609        0.000         0.609         0.609 0.500   0.000           1.000     0.000
+                    kmeans (cotovelo) | grupo     0.721        0.019         0.671         0.773 0.786   0.531           0.844     4.090
+                         kmeans (k=2) | grupo     0.729        0.015         0.696         0.767 0.724   0.701           0.746     0.040
+                              hdbscan | grupo     0.665        0.013         0.628         0.691 0.620   0.283           0.911     2.557
+                 espectral (2 grupos) | grupo     0.605        0.006         0.585         0.616 0.526   0.093           0.934   236.547
+              espectral (2 grupos) | subgrupo     0.751        0.015         0.708         0.789 0.738   0.605           0.845   240.015
+         espectral (2 grupos) | rep. pagerank     0.668        0.041         0.609         0.722 0.656   0.316           0.894   238.275
+espectral (2 grupos) | rep. agrupamento_local     0.613        0.021         0.561         0.700 0.547   0.134           0.921   238.275
+     espectral (2 grupos) | rep. participacao     0.611        0.018         0.591         0.689 0.533   0.110           0.933   238.274
+               espectral (2 grupos) | passeio     0.814        0.014         0.767         0.844 0.877   0.669           0.908     0.225
+                       espectral (5%) | grupo     0.605        0.006         0.585         0.616 0.526   0.093           0.934   236.547
+                    espectral (5%) | subgrupo     0.751        0.015         0.708         0.789 0.738   0.605           0.845   240.024
+               espectral (5%) | rep. pagerank     0.668        0.041         0.609         0.722 0.656   0.316           0.894   236.708
+      espectral (5%) | rep. agrupamento_local     0.613        0.021         0.561         0.700 0.547   0.134           0.921   236.708
+           espectral (5%) | rep. participacao     0.611        0.018         0.591         0.689 0.533   0.110           0.933   236.707
+                     espectral (5%) | passeio     0.814        0.014         0.767         0.844 0.877   0.669           0.908     0.224
+                   infomap (2 grupos) | grupo     0.698        0.020         0.613         0.738 0.646   0.363           0.914   375.886
+                infomap (2 grupos) | subgrupo     0.698        0.020         0.613         0.738 0.646   0.363           0.914   408.113
+           infomap (2 grupos) | rep. pagerank     0.711        0.017         0.675         0.755 0.696   0.556           0.811   386.859
+  infomap (2 grupos) | rep. agrupamento_local     0.750        0.016         0.707         0.788 0.750   0.635           0.823   386.859
+       infomap (2 grupos) | rep. participacao     0.732        0.034         0.639         0.785 0.701   0.500           0.881   386.859
+                 infomap (2 grupos) | passeio     0.740        0.011         0.705         0.763 0.877   0.358           0.986     6.490
+                         infomap (5%) | grupo     0.701        0.022         0.613         0.742 0.655   0.389           0.902   375.886
+                      infomap (5%) | subgrupo     0.703        0.025         0.613         0.760 0.656   0.382           0.909   406.526
+                 infomap (5%) | rep. pagerank     0.717        0.020         0.675         0.763 0.707   0.577           0.807   379.499
+        infomap (5%) | rep. agrupamento_local     0.748        0.018         0.686         0.788 0.753   0.648           0.812   379.499
+             infomap (5%) | rep. participacao     0.696        0.096         0.328         0.785 0.680   0.521           0.809   379.499
+                       infomap (5%) | passeio     0.747        0.019         0.705         0.803 0.877   0.385           0.980     5.985
+                    leiden (2 grupos) | grupo     0.678        0.031         0.627         0.788 0.711   0.687           0.672   107.769
+                 leiden (2 grupos) | subgrupo     0.744        0.025         0.674         0.788 0.814   0.665           0.794   112.539
+            leiden (2 grupos) | rep. pagerank     0.614        0.031         0.555         0.729 0.648   0.612           0.616   115.279
+   leiden (2 grupos) | rep. agrupamento_local     0.649        0.048         0.493         0.799 0.692   0.623           0.665   115.279
+        leiden (2 grupos) | rep. participacao     0.594        0.095         0.372         0.793 0.533   0.406           0.714   115.279
+                  leiden (2 grupos) | passeio     0.742        0.016         0.701         0.791 0.877   0.368           0.983     5.890
+                          leiden (5%) | grupo     0.692        0.015         0.650         0.730 0.760   0.664           0.710   107.769
+                       leiden (5%) | subgrupo     0.767        0.013         0.733         0.796 0.828   0.576           0.890   108.134
+                  leiden (5%) | rep. pagerank     0.717        0.018         0.682         0.759 0.778   0.612           0.785   108.238
+         leiden (5%) | rep. agrupamento_local     0.721        0.026         0.654         0.795 0.785   0.554           0.828   108.238
+              leiden (5%) | rep. participacao     0.712        0.034         0.580         0.770 0.767   0.585           0.793   108.238
+                        leiden (5%) | passeio     0.814        0.014         0.767         0.844 0.878   0.667           0.908     0.262
+         arvore_decisao | B leiden estrutural     0.869        0.012         0.828         0.904 0.900   0.773           0.931     0.029
+          random_forest | B leiden estrutural     0.881        0.011         0.843         0.909 0.931   0.793           0.938     2.052
+            rede_neural | B leiden estrutural     0.871        0.014         0.817         0.899 0.922   0.776           0.932     0.553
+    regressao_logistica | B leiden estrutural     0.885        0.011         0.860         0.913 0.934   0.800           0.940     0.047
+         arvore_decisao | B leiden com rotulo     0.865        0.012         0.839         0.904 0.902   0.774           0.923     0.032
+          random_forest | B leiden com rotulo     0.878        0.011         0.850         0.901 0.928   0.790           0.935     2.110
+            rede_neural | B leiden com rotulo     0.874        0.013         0.836         0.899 0.922   0.776           0.937     0.498
+    regressao_logistica | B leiden com rotulo     0.886        0.011         0.858         0.915 0.934   0.801           0.941     0.053
+        arvore_decisao | B infomap estrutural     0.865        0.014         0.815         0.895 0.899   0.768           0.928     0.021
+         random_forest | B infomap estrutural     0.881        0.011         0.850         0.905 0.929   0.787           0.942     1.802
+           rede_neural | B infomap estrutural     0.875        0.013         0.843         0.905 0.925   0.779           0.936     0.424
+   regressao_logistica | B infomap estrutural     0.887        0.009         0.864         0.909 0.935   0.804           0.940     0.026
+        arvore_decisao | B infomap com rotulo     0.867        0.013         0.840         0.894 0.908   0.774           0.927     0.023
+         random_forest | B infomap com rotulo     0.881        0.010         0.853         0.910 0.930   0.790           0.940     1.906
+           rede_neural | B infomap com rotulo     0.876        0.015         0.811         0.906 0.926   0.781           0.937     0.416
+   regressao_logistica | B infomap com rotulo     0.888        0.010         0.862         0.910 0.935   0.805           0.941     0.032
+      arvore_decisao | B espectral estrutural     0.869        0.012         0.829         0.895 0.901   0.777           0.929     0.019
+       random_forest | B espectral estrutural     0.882        0.011         0.851         0.906 0.932   0.795           0.937     1.675
+         rede_neural | B espectral estrutural     0.874        0.015         0.817         0.905 0.925   0.778           0.935     0.463
+ regressao_logistica | B espectral estrutural     0.888        0.010         0.868         0.913 0.935   0.805           0.941     0.025
+      arvore_decisao | B espectral com rotulo     0.865        0.012         0.836         0.895 0.902   0.777           0.920     0.021
+       random_forest | B espectral com rotulo     0.880        0.010         0.850         0.906 0.930   0.796           0.934     1.905
+         rede_neural | B espectral com rotulo     0.874        0.014         0.829         0.901 0.923   0.777           0.936     0.400
+ regressao_logistica | B espectral com rotulo     0.888        0.011         0.861         0.913 0.936   0.804           0.942     0.034
+         arvore_decisao | B kmeans estrutural     0.869        0.013         0.837         0.897 0.900   0.774           0.930     0.027
+          random_forest | B kmeans estrutural     0.883        0.010         0.857         0.912 0.932   0.791           0.941     1.952
+            rede_neural | B kmeans estrutural     0.869        0.015         0.829         0.905 0.921   0.772           0.931     0.501
+    regressao_logistica | B kmeans estrutural     0.885        0.011         0.855         0.909 0.934   0.802           0.939     0.041
+         arvore_decisao | B kmeans com rotulo     0.865        0.012         0.840         0.898 0.901   0.776           0.922     0.030
+          random_forest | B kmeans com rotulo     0.879        0.011         0.851         0.915 0.929   0.792           0.935     2.010
+            rede_neural | B kmeans com rotulo     0.871        0.014         0.811         0.902 0.921   0.774           0.934     0.468
+    regressao_logistica | B kmeans com rotulo     0.885        0.011         0.861         0.908 0.934   0.801           0.940     0.051
+
+            particao   ari  ari_dp  ari_min  ari_max  n_grupos     W  segundos
+   kmeans (cotovelo) 0.052   0.007    0.037    0.073     10.31   NaN     4.090
+        kmeans (k=2) 0.212   0.004    0.182    0.233      2.00   NaN     0.040
+             hdbscan 0.100   0.001    0.096    0.104      3.00   NaN     2.557
+espectral (2 grupos) 0.021   0.000    0.020    0.021      2.00 0.850   236.547
+      espectral (5%) 0.021   0.000    0.020    0.021      2.00 0.850   236.547
+  infomap (2 grupos) 0.145   0.027    0.026    0.180      2.98 0.650   375.886
+        infomap (5%) 0.151   0.034    0.026    0.221      3.24 0.664   375.886
+   leiden (2 grupos) 0.093   0.049    0.054    0.187      3.00 0.654   107.769
+         leiden (5%) 0.046   0.007    0.035    0.063      8.47 0.846   107.769
+
+Vereditos (acurácia):
+veredito                                        1 melhor  1 melhor (< 0,02)  2 melhor  equivalentes  inconclusivo
+pergunta                                                                                                         
+Classificador − kNN                                    3                  1         0             0             0
+Complemento: B − A                                     0                  0         0            29             3
+Critério 2 grupos − 5%                                 0                  0         4            10             4
+Rede (grupo) − agrupamento tradicional (grupo)         3                  0        12             0             3
+Rede − classificador tradicional                       0                  0       144             0             0
+
+Versões:
+Empty DataFrame
+Columns: []
+Index: []

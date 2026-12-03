@@ -1,0 +1,22 @@
+papel,de,para,rodadas,diferenca_media,ic95_inf,ic95_sup,veredito
+kNN (referência),v1,v2,10,0.0,0.0,0.0,equivalentes
+kNN (referência),v2,v3,10,0.0,0.0,0.0,equivalentes
+kNN (referência),v3,v4,10,0.0,0.0,0.0,equivalentes
+Random forest (atributos),v1,v3,10,0.004132231404958697,-0.0020735861953821233,0.010338049005299516,equivalentes
+Random forest (atributos),v3,v4,10,0.0,0.0,0.0,equivalentes
+Regressão logística (atributos),v3,v4,10,0.0,0.0,0.0,equivalentes
+"Leiden, palpite pelo grupo",v1,v2,10,0.03760330578512398,0.009484450975697747,0.06572216059455022,v2 melhor
+"Leiden, palpite pelo grupo",v2,v3,10,-0.06831955922865014,-0.09044380285054794,-0.046195315606752343,v2 melhor
+"Leiden, palpite pelo grupo",v3,v4,10,0.0,0.0,0.0,equivalentes
+"Infomap, palpite pelo grupo",v2,v3,10,-0.023140495867768607,-0.05473392688852988,0.008452935152992658,inconclusivo
+"Infomap, palpite pelo grupo",v3,v4,10,-0.035674931129476575,-0.061996096951881643,-0.00935376530707151,v3 melhor
+"Espectral, palpite pelo grupo",v2,v3,10,-0.14986225895316804,-0.17307904988378464,-0.12664546802255144,v2 melhor
+"Espectral, palpite pelo grupo",v3,v4,10,0.0,0.0,0.0,equivalentes
+"Leiden, palpite pelo subgrupo",v3,v4,10,0.0,0.0,0.0,equivalentes
+"k-means, palpite pelo grupo",v1,v2,10,0.016942148760330587,-0.018484980431089447,0.05236927795175062,inconclusivo
+"k-means, palpite pelo grupo",v2,v3,10,-0.02823691460055098,-0.09316871665413756,0.03669488745303561,inconclusivo
+"k-means, palpite pelo grupo",v3,v4,10,0.00013774104683196288,-0.004578071876689398,0.004853553970353324,equivalentes
+"HDBSCAN, palpite pelo grupo",v1,v2,10,0.013223140495867768,-0.024336861147544343,0.05078314213927988,inconclusivo
+"HDBSCAN, palpite pelo grupo",v2,v4,10,0.050137741046831906,0.016524627394651915,0.08375085469901189,v4 melhor
+Passeio aleatório,v2,v4,10,-0.008677685950413216,-0.022717965906671186,0.0053625940058447535,inconclusivo
+Classe majoritária,v3,v4,10,0.0,0.0,0.0,equivalentes

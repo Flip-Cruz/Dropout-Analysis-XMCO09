@@ -1,0 +1,5 @@
+versao,data,motivo,o_que_mudou
+v1,12/11,decisões de 12/11,"Rede com limiar W (maior W conexo), Leiden/Louvain/Fast Greedy, protótipos por centralidade (força, intermediação, autovetor), k-means, HDBSCAN, kNN, RF; rede só com o treino e alunos novos ligados a ela"
+v2,15/11,"foco em métodos de rede (Schaeffer, 2007)","Grafo kNN-15; Leiden, Infomap (no lugar do Walktrap) e espectral; granularidade escolhida por validação no treino; palpite por ganho de modularidade; passeio aleatório"
+v3,30/11,"consultoria (18/11): W por método, menos arestas entre grupos, subgrupos, centralidades não correlacionadas, classificadores","Rede transdutiva com limiar W ajustado por método (menos arestas entre grupos, grupos >= 5%); subgrupos; PageRank, agrupamento local e participação; k-means 2-30 pelo cotovelo; classificadores A x B"
+v4,02/12,"critério de 2 grupos, ARI, classificação rede x tradicional, ROC, dispersão","Dois critérios de W (5% e 2 grupos) e grade 0,60-0,90; ARI contra o desfecho; HDBSCAN e k-means (k=2) de volta; passeio aleatório na rede de cada partição; métricas da matriz de confusão e ROC; A x B vira complemento; Infomap com 5 tentativas"
